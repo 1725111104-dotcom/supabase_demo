@@ -2,9 +2,7 @@ $def with(datos)
 <!--Esta línea le avisa al motor de plantillas de web.py que este archivo HTML va a recibir una variable 
 desde Python llamada datos (datos es un diccionario)-->
 <h1>Contactos</h1>
-<!-- Ejemplo de html usando la variable a-->
-$for a in datos:
-    $a['nombre']
+<!--Ejemplo de html usando la variable a en donde devuelve todos los nombres de la base de datos-->
 
 <a href="/insertar_contacto">Nuevo contacto</a>
 

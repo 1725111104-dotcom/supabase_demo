@@ -85,12 +85,13 @@ class ModelContactos:
 
     #Inserta un nuevo contacto en la tabla de contactos
     #El try y el except sirve para ver errores de manera más facil. Podemos ponerle cualquier número pero conviene hacerlos desde el 100
-    def insertarContacto(self, nombre:str,  telefono:str, email:str, foto:str):
+    def insertarContacto(self, nombre:str,  email:str, telefono:str, foto:str):
         try:
+            #INSERT INTO contactos (nombre, telefono, email, foto) VALUES ('nombre', 'telefono', 'email', 'foto');
             nuevo_contacto = {
             "nombre": nombre,
-            "telefono": telefono,
             "email": email,
+            "telefono": telefono,
             "foto": foto
             }
             response = self.supabase.table("contactos").insert(nuevo_contacto).execute()
@@ -112,15 +113,15 @@ class ModelContactos:
             print(f"ERROR 104: {error}")
 
     #Editar la información de un contacto
-    def actualizarContacto(self, id_contacto:str, nombre:str, telefono:str, email:str, foto:str):
+    def actualizarContacto(self, id_contacto:str, nombre:str, email:str, telefono:str, foto:str):
         try:
             id = self.validar_hash(id_contacto)
             if id is None:
                 return []
             editar_contacto = {
                 "nombre": nombre,
-                "telefono": telefono,
                 "email": email,
+                "telefono": telefono,
                 "foto": foto
             }
             response = self.supabase.table("contactos").update(editar_contacto).eq("id_contacto", id).execute()
