@@ -125,3 +125,14 @@
 2026-11-25 20:37:03 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"
 2026-11-25 20:42:04 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"
 2026-11-25 20:42:07 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A&id_contacto=eq.2 "HTTP/2 200 OK"
+2026-11-26 19:49:11 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"
+2026-11-26 19:49:18 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A&id_contacto=eq.2 "HTTP/2 200 OK"
+2026-11-26 19:49:22 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"
+2026-11-26 19:49:24 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A&id_contacto=eq.2 "HTTP/2 200 OK"
+2026-11-26 19:49:34 [INFO] httpx: HTTP Request: PATCH https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?id_contacto=eq.2 "HTTP/2 200 OK"
+2026-11-26 19:49:34 [INFO] mvc.controllers.actualizar_contacto: Contacto actualizado: 2:c1af7576c3b743d54f32d241e4b2db944b0a04898e87f45c41048f1a9a119185
+2026-11-26 19:49:35 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"
+2026-11-26 19:49:46 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A&id_contacto=eq.9 "HTTP/2 200 OK"
+2026-11-26 19:49:51 [INFO] httpx: HTTP Request: DELETE https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?id_contacto=eq.9 "HTTP/2 200 OK"
+2026-11-26 19:49:51 [INFO] mvc.controllers.borrar_contacto: Contacto borrado: 9:7944aadd39b837a124b3fb7f294bdd0973c1ef128a7f843ca8c172a2cd28afb1
+2026-11-26 19:49:52 [INFO] httpx: HTTP Request: GET https://ghdkjnlauujhfhxznszc.supabase.co/rest/v1/contactos?select=%2A "HTTP/2 200 OK"

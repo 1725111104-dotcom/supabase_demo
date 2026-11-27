@@ -23,9 +23,11 @@ class InsertarContacto:
         telefono = formulario['telefono']
 
         archivo = formulario['foto']  # Obtiene el archivo de la foto de perfil
-        foto = archivo.filename  # Obtiene el nombre del archivo
+        # basename evita que el nombre del archivo incluya rutas (ej. ../../algo)
+        foto = os.path.basename(archivo.filename.replace("\\", "/"))  # Obtiene el nombre del archivo
 
-        ruta = os.path.join('mvc/static/img', foto)  # Ruta donde se guardará la foto
+        # Las fotos se guardan en static/fotos (carpeta que web.py sirve como /static/fotos)
+        ruta = os.path.join('static/fotos', foto)  # Ruta donde se guardará la foto
         with open(ruta, 'wb') as file: # Abre el archivo en modo binario para escritura
             file.write(formulario.foto.file.read())  # Guarda el archivo en la ruta especificada
 

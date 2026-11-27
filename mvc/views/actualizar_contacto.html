@@ -12,7 +12,7 @@ $if contacto != []:
         <input type="tel" name="telefono" id="telefono" value="$contacto[0]['telefono']" required><br>
 
         <label>Foto actual:</label><br>
-        <img src="/static/img/$contacto[0]['foto']" alt="Foto de perfil" width="100"><br>
+        <img src="/static/fotos/$contacto[0]['foto']" alt="Foto de perfil" width="100"><br>
         <input type="hidden" name="foto_actual" value="$contacto[0]['foto']">
 
         <label for="foto">Cambiar foto de perfil</label>

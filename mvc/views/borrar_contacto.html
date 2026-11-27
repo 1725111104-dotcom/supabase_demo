@@ -1,7 +1,10 @@
 $def with(contacto)
 
 $if contacto != []:
-    <form name="contacto" method="GET" action="/contactos">
+    <h2>¿Seguro que quieres borrar este contacto?</h2>
+
+    <!-- method POST sin action: envía a la misma URL (/borrar_contacto/<hash>) -->
+    <form name="contacto" method="POST">
         <label for="nombre">Nombre</label>
 
         <input type="text" name="nombre" id="nombre" value="$contacto[0]['nombre']" readonly><br>
@@ -12,7 +15,8 @@ $if contacto != []:
         <label for="telefono">Teléfono</label>
         <input type="tel" name="telefono" id="telefono" value="$contacto[0]['telefono']" readonly><br>
 
-        <button type="button" onclick="location.href='/contactos';" name="regresar" id="regresar">Regresar</button>
+        <button type="submit" name="borrar" id="borrar">Sí, borrar</button>
+        <button type="button" onclick="location.href='/contactos';" name="regresar" id="regresar">Cancelar</button>
     </form>
 
 $else:
